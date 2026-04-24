@@ -1,0 +1,2 @@
+# ECOMMMERCE_CHURN_PREDICTION_DECISION_TREE
+Analisis Prediksi Customer Churn menggunakan algoritma Decision Tree
